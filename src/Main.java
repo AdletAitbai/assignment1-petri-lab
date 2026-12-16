@@ -5,10 +5,10 @@ public class Main {
         System.out.println();
         PetriDish dish = new PetriDish("Dish A", 12);
         dish.add(new Microbe("Adlet", "E.coli", 70, 1.0));
-        dish.add(new Microbe("Alpha", "E.coli", 85, 1.0));
-        dish.add(new Microbe("Titan", "Bacillus", 35, 4.0));
-        dish.add(new Microbe("Tiny", "Bacillus", 60, 0.5));
-        dish.add(new Microbe("Nova", "Streptococcus"));
+        dish.add(new Microbe("Sayan", "E.coli", 85, 1.0));
+        dish.add(new Microbe("BigFriend", "Bacillus", 35, 4.0));
+        dish.add(new Microbe("Friend", "Bacillus", 60, 0.5));
+        dish.add(new Microbe("Amangeldy", "Streptococcus"));
 
         dish.printReport();
         System.out.println();
