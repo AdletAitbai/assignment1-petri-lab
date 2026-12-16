@@ -28,7 +28,7 @@ public class Main {
             System.out.println();
         }
 
-        System.out.println("=== FINAL SUMMARY ===");
+        System.out.println("Final summary:");
         System.out.println(dish);
         System.out.println("Strongest: " + dish.strongest());
         System.out.printf("Average energy: %.1f%n", dish.averageEnergy());
