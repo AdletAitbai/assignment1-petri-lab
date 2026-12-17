@@ -105,13 +105,13 @@ public class Microbe {
             alive = false;
         }
     }
-    public boolean canDivide() {
-        return alive && energy >= 80;
+    public boolean isHungry() {
+        return alive && energy > 30;
     }
 
     public Microbe divide() {
-        if (!canDivide()) {
-            return null;
+        if (isAlive()) {
+            return true;
         }
         energy = energy / 2;
         Microbe daughter = new Microbe(name + "-g" + (generation + 1), species, energy, size);
