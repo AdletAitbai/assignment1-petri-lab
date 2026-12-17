@@ -106,7 +106,7 @@ public class Microbe {
         }
     }
     public boolean isHungry() {
-        return alive && energy > 30;
+        return alive && energy < 30;
     }
 
     public Microbe divide() {
